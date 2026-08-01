@@ -79,10 +79,15 @@ Combino experiência em **gestão pública e corporativa** com rigor acadêmico 
 
 1. **Machine Learning em Finanças Públicas:**  
    LIMA, P. S.; SANTANA, E. E. C. et al. *Estimativas de Arrecadação do ICMS do Estado do Maranhão usando Algoritmos de Machine Learning*. In: **13ª Conferência IFBAE** (Instituto Franco-Brasileiro de Administração de Empresas), Grenoble - França, 2025.
+
 2. **Comportamento do Consumidor & Estratégias:**  
    LIMA, P. S. *Comportamento e Percepção: O que pensam os consumidores de alimentos naturais?* Caderno Profissional de Marketing, v. 9, 2021.
+
 3. **Desenvolvimento Organizacional:**  
-   LIMA, P. S.; FERREIRA, T. C. *O Comportamento do Consumidor de Alimentos Naturais*. In: O indivíduo e suas estratégias para o desenvolvimento organizacional. Ed. Motes, 2018.
+   LIMA, P. S.; FERREIRA, T. C. *O Comportamento do Consumidor de Alimentos Naturais*. In: *O indivíduo e suas estratégias para o desenvolvimento organizacional*. Ed. Motes, 2018.
+
+4. **Sistemas Web, Service Desk e ODS 9:**  
+   SANTOS JUNIOR, D. J. S.; PEREIRA, G. L. C.; MENDES, M. e S.; **LIMA, P. S.**; LIMA, E. C. S.; MAGALHÃES, Y. C. *Sistema Web de Avaliação de Satisfação em Service Desk Educacional como Suporte ao ODS 9*. **Revista Ibero-Americana de Humanidades, Ciências e Educação**, v. 12, p. 1-14, 2026.
 
 ---
 
